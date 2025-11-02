@@ -18,6 +18,7 @@ with tabs[0]:
     st.header("About Legal Ease AI")
     st.write("""
     Key Features:
+    
     1️⃣ ⚖️ Document Simplification: Converts complex legal text into easy-to-understand language.  
     2️⃣ 📄 PDF Support: Upload contracts, case files, or judgments for instant analysis.  
     3️⃣ 🧠 AI-Powered Insights: Uses Gemini and Groq for professional reasoning.  
@@ -83,4 +84,5 @@ with tabs[1]:
         st.write("### 🧾 Summary:")
         st.write(response["Summarization"])
         st.write("### 💡 Advice:")
+
         st.write(response["Explanation"])
