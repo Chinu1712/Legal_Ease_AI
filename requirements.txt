@@ -1,0 +1,20 @@
+# Core framework
+streamlit
+python-dotenv
+
+# LangChain ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langchain-groq
+
+# PDF parsing & text processing
+pypdf
+PyMuPDF
+tiktoken
+faiss-cpu  # optional, for future vectorstore or RAG features
+
+# Optional dependencies (recommended)
+protobuf<5.0.0
+requests
